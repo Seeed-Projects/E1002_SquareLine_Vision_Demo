@@ -1,0 +1,24 @@
+{
+    "files.associations": {
+        "tft_espi_esp32_c3.c": "cpp"
+    },
+    "cmake.sourceDirectory": "D:/Seeed_code/E1002/weather_squareline(2)/weather_7/src/ui",
+    "MicroPython.executeButton": [
+        {
+            "text": "▶",
+            "tooltip": "Run",
+            "alignment": "left",
+            "command": "extension.executeFile",
+            "priority": 3.5
+        }
+    ],
+    "MicroPython.syncButton": [
+        {
+            "text": "$(sync)",
+            "tooltip": "sync",
+            "alignment": "left",
+            "command": "extension.execute",
+            "priority": 4
+        }
+    ]
+}
